@@ -65,6 +65,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Open Corporates](https://opencorporates.com/) – The largest open database of companies in the world.
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
+- [Edgrapi](https://edgrapi.com/) – JSON API over US federal contracts, spending, grants, lobbying filings and congressional stock trades, with links to the official source records.
 
 ## Communities & Organizations
 
