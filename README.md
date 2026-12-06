@@ -65,6 +65,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Open Corporates](https://opencorporates.com/) – The largest open database of companies in the world.
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
+- [Datos Abiertos de España](https://github.com/PabloTheBlink/datos-abiertos-espana) – Automated open datasets of Spanish public procurement (PLACSP tenders), BOE public auctions, BDNS grants, civil service exams, and fuel stations in clean CSV/JSON.
 
 ## Communities & Organizations
 
