@@ -52,6 +52,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [TheyWorkForYou](https://www.theyworkforyou.com/) – Tracks and explains what UK MPs do in Parliament.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions in git: any provision on any date, and the law that wrote each word.
 - [Charitology](https://github.com/theguysaccount/charitology) – Open-source Global Charity Index (31 jurisdictions, 3.34M official registry records), 48 public funding-flow datasets, and free MIT-licensed Charity OS.
+- [Australia State AI Adoption & Governance Benchmark 2026](https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/) - Open-access national and 8-state Australian benchmark combining ABS 8165.0 business demography (2,814,778 trading businesses), official state public-sector AI frameworks (NSW, VIC, QLD, WA, SA, TAS, ACT, NT), and a 376-organisation empirical study.
 
 ## Digital Democracy & Participation
 
