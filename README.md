@@ -52,6 +52,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [TheyWorkForYou](https://www.theyworkforyou.com/) – Tracks and explains what UK MPs do in Parliament.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions in git: any provision on any date, and the law that wrote each word.
 - [Charitology](https://github.com/theguysaccount/charitology) – Open-source Global Charity Index (31 jurisdictions, 3.34M official registry records), 48 public funding-flow datasets, and free MIT-licensed Charity OS.
+- [The Octopus Files Open Records Search](https://mcp.theoctopusfiles.com/preview) – Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records), with the source PDF and page for every hit. No sign-up.
 
 ## Digital Democracy & Participation
 
