@@ -55,6 +55,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 
 ## Digital Democracy & Participation
 
+- [CivicHalls](https://civichalls.com/) – A discussion and deliberation platform without engagement ranking, where members choose topic lenses and a city, country or global scope, hold structured debates and vote on resolutions.
 - [DemocracyOS](https://github.com/DemocracyOS/app) – A platform for discussing and voting on proposals to promote participatory democracy.
 - [Loomio](https://www.loomio.org/) – A decision-making platform for organizations and communities.
 - [vTaiwan](https://info.vtaiwan.tw/) – A digital democracy initiative in Taiwan to bring open consultation to public policymaking.
