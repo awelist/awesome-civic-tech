@@ -66,6 +66,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
 - [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – Open CC0-1.0 dataset combining live U.S. federal, state, D.C., and 119th Congress officeholders, 33,791 Census ZCTA5-to-congressional-district mappings, and the 2025/2008 USCIS naturalization civics banks.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open public-health data directory and clinical utility toolkit covering 134,700+ Vietnam medical & 5,900+ BHYT facilities, 60 client-side calculators, 52 health quizzes, and a read-only MCP endpoint (CC-BY-4.0, educational/Zero-PHI).
 
 ## Communities & Organizations
 
