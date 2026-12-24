@@ -50,6 +50,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Open States](https://openstates.org/) – Track state-level legislation and lawmakers in the U.S.
 - [Sunlight Foundation (archived)](https://sunlightfoundation.com/) – Resources for increasing government transparency and accountability.
 - [TheyWorkForYou](https://www.theyworkforyou.com/) – Tracks and explains what UK MPs do in Parliament.
+- [Tenderline.uk](https://tenderline.uk/) – UK public-sector tender, contract award, and spending transparency platform built on official UK OCDS procurement notices.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions in git: any provision on any date, and the law that wrote each word.
 - [Charitology](https://github.com/theguysaccount/charitology) – Open-source Global Charity Index (31 jurisdictions, 3.34M official registry records), 48 public funding-flow datasets, and free MIT-licensed Charity OS.
 
