@@ -64,6 +64,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Data.gov](https://data.gov/) – The U.S. government’s open data portal with datasets across sectors.
 - [Open Corporates](https://opencorporates.com/) – The largest open database of companies in the world.
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
+- [India Election Results Open Data (ChunavUpdate)](https://chunavupdate.com/en/open-data/) – Open CC BY 4.0 JSON archive of verified ECI and SEC Indian election records (1951–2026) for journalists, researchers, and civic-tech apps ([GitHub](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139)).
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
 - [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – Open CC0-1.0 dataset combining live U.S. federal, state, D.C., and 119th Congress officeholders, 33,791 Census ZCTA5-to-congressional-district mappings, and the 2025/2008 USCIS naturalization civics banks.
 
