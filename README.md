@@ -52,6 +52,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [TheyWorkForYou](https://www.theyworkforyou.com/) – Tracks and explains what UK MPs do in Parliament.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions in git: any provision on any date, and the law that wrote each word.
 - [Charitology](https://github.com/theguysaccount/charitology) – Open-source Global Charity Index (31 jurisdictions, 3.34M official registry records), 48 public funding-flow datasets, and free MIT-licensed Charity OS.
+- [EU Democracy Hub](https://www.euhub.page/) – Plain-language tracker of EU decisions (Parliament votes, Council, Commission, sanctions) in English, Spanish, Ukrainian and Russian, linking each item to its official source.
 
 ## Digital Democracy & Participation
 
