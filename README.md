@@ -67,6 +67,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
 - [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – Open CC0-1.0 dataset combining live U.S. federal, state, D.C., and 119th Congress officeholders, 33,791 Census ZCTA5-to-congressional-district mappings, and the 2025/2008 USCIS naturalization civics banks.
+- [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) – Openly licensed (CC BY 4.0) national AI-statistics dataset for Saudi Arabia in the Middle East, with 19 official indicators on AI registrations, awareness, adoption, companies, and deals.
 
 ## Communities & Organizations
 
