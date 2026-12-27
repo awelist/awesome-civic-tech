@@ -43,6 +43,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Public Input](https://publicinput.com/) – Tools for online civic engagement and public consultation.
 - [Commonplace](https://www.commonplace.is/) – A platform for community consultation on urban planning and development.
 - [Your Priorities](https://www.citizens.is/apps/) – A participatory platform for crowdsourcing ideas and discussions from citizens.
+- [Grant Needs Table](https://gt-bots.github.io/grant-needs-worksheet/) – Free browser tool that takes a U.S. program-site address and returns American Community Survey poverty, health insurance, vehicle access and limited-English figures for residents within a chosen straight-line radius, with margins of error and county and state comparisons, for nonprofit grant needs statements.
 
 ## Open Government & Transparency
 
