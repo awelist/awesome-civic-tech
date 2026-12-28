@@ -43,6 +43,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Public Input](https://publicinput.com/) – Tools for online civic engagement and public consultation.
 - [Commonplace](https://www.commonplace.is/) – A platform for community consultation on urban planning and development.
 - [Your Priorities](https://www.citizens.is/apps/) – A participatory platform for crowdsourcing ideas and discussions from citizens.
+- [StillProblem](https://stillproblem.my.id/) – Open-source board of news-verified everyday problems by country, labelled Solved, Partially solved or Open gap, with mapped government, private and community services and an honest assessment of where AI could help.
 
 ## Open Government & Transparency
 
