@@ -1,41 +1,79 @@
-doc "Awesome Name" {
+doc "Awesome Civic Tech" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of open source projects, platforms, communities, and tools advancing civic engagement and public service through technology.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Civic Tech is the use of technology to empower citizens, improve government services, promote transparency, and enable more open and participatory governance.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [Civic Tech Field Guide](https://civictech.guide/) – A global resource library documenting thousands of civic tech tools, case studies, and organizations.
+    | - [Code for All](https://codeforall.org/) – An international network of civic tech organizations sharing knowledge and practices.
+    | - [mySociety Research](https://www.mysociety.org/research/) – Studies and insights into civic technology and digital democracy.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Civic Tech Platforms" {
+    | - [FixMyStreet](https://www.fixmystreet.com/) – A platform for reporting local problems like potholes or streetlight outages to municipal authorities.
+    | - [Open311](http://www.open311.org/) – An open standard for civic issue tracking and reporting.
+    | - [Decidim](https://decidim.org/) – A digital infrastructure for participatory democracy, used by cities around the world.
+    | - [Consul](https://consuldemocracy.org/) – Open source platform for citizen participation in democratic processes.
+    | - [Pol.is](https://pol.is/) – A real-time system for gathering, analyzing, and understanding what large groups of people think in their own words.
+  }
+
+  section "Civic Apps & Tools" {
+    | - [SeeClickFix](https://seeclickfix.com/) – Allows residents to report non-emergency issues directly to local governments.
+    | - [Public Input](https://publicinput.com/) – Tools for online civic engagement and public consultation.
+    | - [Commonplace](https://www.commonplace.is/) – A platform for community consultation on urban planning and development.
+    | - [Your Priorities](https://www.citizens.is/apps/) – A participatory platform for crowdsourcing ideas and discussions from citizens.
+  }
+
+  section "Open Government & Transparency" {
+    | - [OpenGov Foundation](https://www.opengovfoundation.org/) – Builds tools to help governments become more open, responsive, and accountable.
+    | - [Open States](https://openstates.org/) – Track state-level legislation and lawmakers in the U.S.
+    | - [Sunlight Foundation (archived)](https://sunlightfoundation.com/) – Resources for increasing government transparency and accountability.
+    | - [TheyWorkForYou](https://www.theyworkforyou.com/) – Tracks and explains what UK MPs do in Parliament.
+    | - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions in git: any provision on any date, and the law that wrote each word.
+    | - [Charitology](https://github.com/theguysaccount/charitology) – Open-source Global Charity Index (31 jurisdictions, 3.34M official registry records), 48 public funding-flow datasets, and free MIT-licensed Charity OS.
+    | - [The Octopus Files Open Records Search](https://mcp.theoctopusfiles.com/preview) – Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records), with the source PDF and page for every hit. No sign-up.
+  }
+
+  section "Digital Democracy & Participation" {
+    | - [DemocracyOS](https://github.com/DemocracyOS/app) – A platform for discussing and voting on proposals to promote participatory democracy.
+    | - [Loomio](https://www.loomio.org/) – A decision-making platform for organizations and communities.
+    | - [vTaiwan](https://info.vtaiwan.tw/) – A digital democracy initiative in Taiwan to bring open consultation to public policymaking.
+  }
+
+  section "Data Sources & APIs" {
+    | - [Data.gov](https://data.gov/) – The U.S. government’s open data portal with datasets across sectors.
+    | - [Open Corporates](https://opencorporates.com/) – The largest open database of companies in the world.
+    | - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
+    | - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
+    | - [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – Open CC0-1.0 dataset combining live U.S. federal, state, D.C., and 119th Congress officeholders, 33,791 Census ZCTA5-to-congressional-district mappings, and the 2025/2008 USCIS naturalization civics banks.
+  }
+
+  section "Communities & Organizations" {
+    | - [Code for America](https://www.codeforamerica.org/) – A nonprofit building digital services and improving government tech in the U.S.
+    | - [mySociety](https://www.mysociety.org/) – UK-based organization building civic tech tools for citizen engagement and transparency.
+    | - [Open Knowledge Foundation](https://okfn.org/) – Promotes open knowledge, open data, and civic technology initiatives worldwide.
+    | - [Civic Hall](https://civichall.org/) – A collaborative space and organization for civic tech innovators and organizations.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Open Governance](https://github.com/brandonhimpfen/awesome-open-governance)** – Projects, platforms, and APIs for transparency, civic tech, and global governance.
+    | - **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)** – Resources for political theory, public policy, and governance.
+    | - **[Awesome Human Rights](https://github.com/brandonhimpfen/awesome-human-rights)** – Tools and platforms supporting justice, equality, and civil liberties.
+    | - **[Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data)** – Curated open datasets and data access tools.
+    | - **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)** – Investigative, data, and digital journalism resources.
   }
 
   section "Contribute" {
@@ -45,17 +83,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
