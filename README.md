@@ -43,6 +43,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Public Input](https://publicinput.com/) – Tools for online civic engagement and public consultation.
 - [Commonplace](https://www.commonplace.is/) – A platform for community consultation on urban planning and development.
 - [Your Priorities](https://www.citizens.is/apps/) – A participatory platform for crowdsourcing ideas and discussions from citizens.
+- [ad-grants-audit](https://github.com/jason11758/ad-grants-audit) – Zero-dependency MIT read-only CLI and library for checking 501(c)(3) Google Ad Grants accounts against Google policy floors (CTR, Quality Score, ad groups, sitelinks, conversion tracking).
 
 ## Open Government & Transparency
 
